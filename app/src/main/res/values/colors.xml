@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand: navy korporat -->
+    <color name="brand_header">#12294A</color>
+    <color name="on_header">#FFFFFF</color>
+    <color name="on_header_variant">#C9D6E8</color>
+
+    <color name="md_primary">#1B365D</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#D6E3F5</color>
+    <color name="md_on_primary_container">#0B2545</color>
+    <color name="md_secondary">#475569</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#E2E8F0</color>
+    <color name="md_on_secondary_container">#1E293B</color>
+    <color name="md_tertiary">#0F766E</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+
+    <color name="md_background">#F4F6F9</color>
+    <color name="md_surface">#FFFFFF</color>
+    <color name="md_on_surface">#0F172A</color>
+    <color name="md_surface_variant">#E7ECF2</color>
+    <color name="md_on_surface_variant">#475569</color>
+    <color name="md_outline">#94A3B8</color>
+    <color name="md_outline_variant">#D5DCE5</color>
+    <color name="md_surface_high">#EEF2F7</color>
+
+    <color name="ic_launcher_background">#1B365D</color>
+
+    <!-- Gradasi & kedalaman 3D -->
+    <color name="gradient_start">#12294A</color>
+    <color name="gradient_center">#1B365D</color>
+    <color name="gradient_end">#2F63A8</color>
+    <color name="btn_gradient_start">#1B365D</color>
+    <color name="btn_gradient_end">#2F6BB8</color>
+    <color name="bg_screen_start">#F7F9FC</color>
+    <color name="bg_screen_end">#E4EBF5</color>
+    <color name="shadow_tint">#1B365D</color>
+</resources>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Bentuk: sudut tegas dan profesional -->
+    <style name="ShapeAppearance.EventNote.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">6dp</item>
+    </style>
+    <style name="ShapeAppearance.EventNote.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="ShapeAppearance.EventNote.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="ShapeAppearance.EventNote.Button" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <!-- Tipografi: judul medium, tegas -->
+    <style name="TextAppearance.EventNote.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.EventNote.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.EventNote.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.EventNote.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.EventNote.Label" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <!-- Tombol: persegi bersudut, bukan pil -->
+    <style name="Widget.EventNote.Button" parent="Widget.Material3.Button">
+        <item name="shapeAppearance">@style/ShapeAppearance.EventNote.Button</item>
+        <item name="android:textAppearance">@style/TextAppearance.EventNote.Title</item>
+    </style>
+    <style name="Widget.EventNote.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="shapeAppearance">@style/ShapeAppearance.EventNote.Button</item>
+        <item name="android:textAppearance">@style/TextAppearance.EventNote.Title</item>
+    </style>
+    <style name="Widget.EventNote.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="shapeAppearance">@style/ShapeAppearance.EventNote.Button</item>
+    </style>
+
+    <!-- Tombol utama bergradasi dengan efek timbul dan tertekan -->
+    <style name="Widget.EventNote.GradientButton" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/bg_button_gradient</item>
+        <item name="android:textColor">@color/on_header</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:elevation">6dp</item>
+        <item name="android:stateListAnimator">@animator/press_3d</item>
+        <item name="android:outlineSpotShadowColor">@color/shadow_tint</item>
+    </style>
+
+    <style name="Theme.EventNote" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_on_primary_container</item>
+        <item name="colorSecondary">@color/md_secondary</item>
+        <item name="colorOnSecondary">@color/md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_on_secondary_container</item>
+        <item name="colorTertiary">@color/md_tertiary</item>
+        <item name="colorOnTertiary">@color/md_on_tertiary</item>
+
+        <item name="android:colorBackground">@color/md_background</item>
+        <item name="colorOnBackground">@color/md_on_surface</item>
+        <item name="colorSurface">@color/md_surface</item>
+        <item name="colorOnSurface">@color/md_on_surface</item>
+        <item name="colorSurfaceVariant">@color/md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_on_surface_variant</item>
+        <item name="colorOutline">@color/md_outline</item>
+        <item name="colorOutlineVariant">@color/md_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/md_surface</item>
+        <item name="colorSurfaceContainerLow">@color/md_surface</item>
+        <item name="colorSurfaceContainer">@color/md_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/md_surface</item>
+        <item name="colorSurfaceContainerHighest">@color/md_surface_high</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.EventNote.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.EventNote.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.EventNote.Large</item>
+
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.EventNote.Headline</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.EventNote.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.EventNote.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.EventNote.Title</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.EventNote.Label</item>
+
+        <item name="materialButtonStyle">@style/Widget.EventNote.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.EventNote.Button.Outlined</item>
+
+        <!-- Status bar menyatu dengan header navy -->
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:statusBarColor">@color/brand_header</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

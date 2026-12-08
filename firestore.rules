@@ -1,0 +1,52 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isGroupMember(groupId) {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/group_members/$(groupId + '_' + request.auth.uid));
+    }
+
+    function isGroupAdmin(groupId) {
+      return isGroupMember(groupId) &&
+        get(/databases/$(database)/documents/group_members/$(groupId + '_' + request.auth.uid)).data.role == 'admin';
+    }
+
+    match /users/{uid} {
+      allow read, write: if isSignedIn() && request.auth.uid == uid;
+    }
+
+    match /groups/{groupId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() && request.resource.data.createdBy == request.auth.uid;
+      allow update, delete: if isGroupAdmin(groupId);
+    }
+
+    match /group_members/{memberId} {
+      allow read: if isSignedIn() &&
+        (resource.data.userId == request.auth.uid || isGroupMember(resource.data.groupId));
+      allow create: if isSignedIn() &&
+        request.resource.data.userId == request.auth.uid &&
+        memberId == request.resource.data.groupId + '_' + request.auth.uid;
+      allow delete: if isSignedIn() &&
+        (resource.data.userId == request.auth.uid || isGroupAdmin(resource.data.groupId));
+    }
+
+    match /group_events/{eventId} {
+      allow read: if isGroupMember(resource.data.groupId);
+      allow create: if isGroupMember(request.resource.data.groupId) &&
+        request.resource.data.createdBy == request.auth.uid;
+      allow update, delete: if isGroupMember(resource.data.groupId) &&
+        (resource.data.createdBy == request.auth.uid || isGroupAdmin(resource.data.groupId));
+    }
+
+    match /notifications/{notifId} {
+      allow read: if isSignedIn() && resource.data.recipientUid == request.auth.uid;
+      allow write: if false; // Hanya dikirim melalui Cloud Functions / backend tepercaya
+    }
+  }
+}

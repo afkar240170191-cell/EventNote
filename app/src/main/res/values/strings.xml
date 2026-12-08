@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EventNote</string>
+    <string name="app_tagline">Sistem Manajemen Agenda Organisasi</string>
+    <string name="events_subtitle">Kelola rapat, kegiatan, dan acara organisasi</string>
+
+    <!-- Auth -->
+    <string name="login_title">Masuk ke akun Anda</string>
+    <string name="login_subtitle">Gunakan akun organisasi Anda untuk melanjutkan</string>
+    <string name="register_title">Pendaftaran akun</string>
+    <string name="register_subtitle">Lengkapi data berikut untuk membuat akun baru</string>
+    <string name="hint_name">Nama lengkap</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Kata sandi</string>
+    <string name="hint_confirm_password">Konfirmasi kata sandi</string>
+    <string name="action_login">Masuk</string>
+    <string name="action_register">Daftar</string>
+    <string name="login_no_account">Belum punya akun? Daftar</string>
+    <string name="register_have_account">Sudah punya akun? Masuk</string>
+    <string name="error_name_required">Nama wajib diisi</string>
+    <string name="error_email_required">Email wajib diisi</string>
+    <string name="error_email_invalid">Format email tidak valid</string>
+    <string name="error_password_required">Kata sandi wajib diisi</string>
+    <string name="error_password_short">Kata sandi minimal 6 karakter</string>
+    <string name="error_password_mismatch">Konfirmasi kata sandi tidak cocok</string>
+    <string name="error_email_taken">Email sudah terdaftar. Gunakan email lain atau masuk.</string>
+    <string name="error_invalid_credentials">Email atau kata sandi salah.</string>
+    <string name="error_generic">Terjadi kesalahan. Silakan coba lagi.</string>
+
+    <!-- Navigasi & daftar -->
+    <string name="nav_events">Agenda</string>
+    <string name="nav_profile">Profil</string>
+    <string name="events_title">Agenda Organisasi</string>
+    <string name="search_hint">Cari judul atau lokasi</string>
+    <string name="filter_all">Semua</string>
+    <string name="fab_add">Tambah acara</string>
+    <string name="empty_events_title">Belum ada acara</string>
+    <string name="empty_events_message">Ketuk tombol + untuk menambahkan acara pertama Anda.</string>
+    <string name="empty_search_title">Acara tidak ditemukan</string>
+    <string name="empty_search_message">Coba kata kunci atau kategori lain.</string>
+    <string name="error_load_title">Gagal memuat data</string>
+    <string name="error_load_message">Terjadi masalah saat membaca data. Silakan coba lagi.</string>
+    <string name="action_retry">Coba lagi</string>
+
+    <string-array name="categories">
+        <item>Rapat</item>
+        <item>Kegiatan</item>
+        <item>Pelatihan</item>
+        <item>Seminar</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <!-- Form -->
+    <string name="form_title_add">Tambah Acara</string>
+    <string name="form_title_edit">Ubah Acara</string>
+    <string name="hint_title">Nama acara</string>
+    <string name="hint_category">Kategori</string>
+    <string name="hint_location">Lokasi / ruangan</string>
+    <string name="hint_description">Deskripsi (opsional)</string>
+    <string name="hint_date">Tanggal</string>
+    <string name="hint_time">Waktu</string>
+    <string name="reminder_label">Ingatkan 30 menit sebelumnya</string>
+    <string name="action_save">Simpan</string>
+    <string name="error_title_required">Judul wajib diisi</string>
+    <string name="error_title_short">Judul minimal 3 karakter</string>
+    <string name="error_category_required">Pilih kategori</string>
+    <string name="error_location_required">Lokasi wajib diisi</string>
+    <string name="error_date_required">Pilih tanggal</string>
+    <string name="error_time_required">Pilih waktu</string>
+    <string name="error_reminder_past">Pengingat hanya bisa untuk waktu yang akan datang</string>
+    <string name="msg_saved">Acara disimpan</string>
+    <string name="msg_save_failed">Gagal menyimpan acara. Silakan coba lagi.</string>
+    <string name="msg_notification_denied">Izin notifikasi ditolak. Pengingat tidak diaktifkan, acara tetap bisa disimpan.</string>
+    <string name="msg_event_not_found">Acara tidak ditemukan</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Detail Acara</string>
+    <string name="action_edit">Ubah</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_cancel">Batal</string>
+    <string name="dialog_delete_title">Hapus acara?</string>
+    <string name="dialog_delete_message">\"%1$s\" akan dihapus secara permanen.</string>
+    <string name="action_open_map">Buka lokasi di peta</string>
+    <string name="msg_no_map_app">Tidak ada aplikasi peta yang terpasang</string>
+    <string name="reminder_on">Pengingat aktif (30 menit sebelumnya)</string>
+    <string name="reminder_off">Tanpa pengingat</string>
+    <string name="no_description">Tidak ada deskripsi</string>
+    <string name="cd_reminder">Pengingat aktif</string>
+    <string name="cd_back">Kembali</string>
+
+    <!-- Profil -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_dark_mode">Mode gelap</string>
+    <string name="profile_version">Versi %1$s</string>
+    <string name="action_logout">Keluar</string>
+    <string name="dialog_logout_title">Keluar dari akun?</string>
+    <string name="dialog_logout_message">Anda perlu masuk lagi untuk mengakses acara.</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_channel_name">Pengingat acara</string>
+    <string name="notif_channel_desc">Pengingat sebelum acara Anda dimulai</string>
+    <string name="notif_title">Segera dimulai: %1$s</string>
+    <string name="notif_text">Pukul %1$s di %2$s</string>
+
+    <!-- Firebase & Google Sign-In -->
+    <string name="action_login_google">Masuk dengan Google</string>
+    <string name="error_google_cancelled">Login Google dibatalkan.</string>
+    <string name="error_google_failed">Gagal masuk dengan Google. Pastikan akun dan koneksi tersedia.</string>
+    <string name="error_network">Koneksi internet bermasalah. Periksa jaringan Anda.</string>
+    <string name="error_weak_password">Kata sandi terlalu lemah. Gunakan minimal 6 karakter.</string>
+    <string name="error_user_disabled">Akun ini telah dinonaktifkan.</string>
+    <string name="error_account_exists_different_credential">Email sudah terdaftar dengan metode login lain. Gunakan email dan kata sandi untuk masuk.</string>
+
+    <!-- Grup Kegiatan Bersama -->
+    <string name="nav_groups">Grup</string>
+    <string name="groups_title">Grup Kegiatan</string>
+    <string name="groups_empty">Belum ada grup. Buat grup baru atau gabung dengan kode undangan.</string>
+    <string name="action_create_group">Buat Grup</string>
+    <string name="action_join_group">Gabung Grup</string>
+    <string name="hint_group_name">Nama grup</string>
+    <string name="hint_group_desc">Deskripsi grup</string>
+    <string name="hint_invite_code">Kode undangan (6 karakter)</string>
+    <string name="group_invite_code_label">Kode Undangan: %1$s (ketuk untuk salin)</string>
+    <string name="group_invite_copied">Kode undangan disalin</string>
+    <string name="group_members_count">%1$d Anggota</string>
+    <string name="group_members_title">Anggota Grup</string>
+    <string name="group_events_empty">Belum ada jadwal kegiatan bersama.</string>
+    <string name="action_add_group_event">Tambah Jadwal</string>
+    <string name="action_edit_group_event">Ubah</string>
+    <string name="action_cancel_group_event">Batalkan</string>
+    <string name="status_cancelled">Dibatalkan</string>
+</resources>

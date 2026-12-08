@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "531758629116",
+    "project_id": "eventnote-6115f",
+    "storage_bucket": "eventnote-6115f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531758629116:android:4cdbd014e39c1151c41779",
+        "android_client_info": {
+          "package_name": "com.eventnote.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbwAXUpJmPrlW92dO1nYW71madULXMajg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531758629116:android:36c3bb68929831f7c41779",
+        "android_client_info": {
+          "package_name": "com.example.eventnote"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbwAXUpJmPrlW92dO1nYW71madULXMajg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
